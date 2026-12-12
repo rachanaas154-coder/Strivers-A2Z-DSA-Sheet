@@ -1,0 +1,25 @@
+Given two sorted arrays nums1 and nums2, return an array that contains the union of these two arrays. The elements in the union must be in ascending order.
+The union of two arrays is an array where all values are distinct and are present in either the first array, the second array, or both.
+Example 1:
+Input: nums1 = [1, 2, 3, 4, 5], nums2 = [1, 2, 7]
+Output: [1, 2, 3, 4, 5, 7]
+Explanation:
+The elements 1, 2 are common to both, 3, 4, 5 are from nums1 and 7 is from nums2
+
+vector<int> unionArray(vector<int>& nums1, vector<int>& nums2) {
+        set<int> st;
+        int nums1.size() =n1;
+        int nums2.size() =n2; 
+        for(int i=0; i<n1; i++){
+            st.insert(nums1[i]);
+        }
+        for(int i=0; i<n2; i++){
+            st.insert(nums2[i]);
+        }
+        vector<int> temp;
+        for(auto it:st){
+            temp.push_back(it)
+        }
+        return temp;
+    }
+};
