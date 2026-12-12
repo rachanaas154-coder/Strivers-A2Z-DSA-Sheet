@@ -1,0 +1,23 @@
+Given an array nums containing n distinct numbers in the range [0, n], return the only number in the range that is missing from the array.
+Example 1:
+Input: nums = [3,0,1]
+Output: 2
+class Solution {
+public:
+    int missingNumber(vector<int>& nums) {
+        int n = nums.size();
+        for(int i=0; i<(n+1); i++){
+            bool found = false;
+            for(int j=0; j<n; j++){
+                if(nums[j]==i){
+                    found = true;
+                    break;
+                }                
+            }
+            if(!found){
+                return i;
+            }
+        }
+        return -1;
+    }
+};
